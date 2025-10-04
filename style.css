@@ -1,0 +1,111 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  text-align: center;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(10px);
+}
+
+#display {
+  font-size: 3.8rem;
+  margin-bottom: 25px;
+  color: #00ffe0;
+  text-shadow: 0 0 15px #00ffe0, 0 0 30px #00ffe0, 0 0 45px #00ffe0;
+  letter-spacing: 3px;
+}
+
+/* Buttons */
+.buttons button {
+  margin: 10px;
+  padding: 12px 28px;
+  font-size: 1.1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  color: #fff;
+  transition: all 0.3s ease;
+}
+
+/* Start Button */
+.start {
+  background: #28a745;
+}
+.start:hover {
+  background: #218838;
+  transform: scale(1.05);
+}
+
+/* Stop Button */
+.stop {
+  background: #dc3545;
+}
+.stop:hover {
+  background: #c82333;
+  transform: scale(1.05);
+}
+
+/* Reset Button */
+.reset {
+  background: #007bff;
+}
+.reset:hover {
+  background: #0056b3;
+  transform: scale(1.05);
+}
+
+/* Lap Button */
+.lap {
+  background: #6f42c1;
+}
+.lap:hover {
+  background: #5a32a3;
+  transform: scale(1.05);
+}
+
+/* Laps section */
+#laps {
+  list-style: none;
+  margin-top: 25px;
+  padding: 0;
+}
+
+#laps li {
+  background: rgba(255, 255, 255, 0.1);
+  margin: 6px auto;
+  padding: 12px;
+  border-radius: 8px;
+  width: 220px;
+  font-size: 1rem;
+  color: #ffcc70;
+  animation: fadeIn 0.5s ease-in;
+}
+
+/* Smooth entry animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+/* Buttons */
+.buttons button {
+  margin: 10px;
+  padding: 12px 28px;
+  font-size: 1.1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  color: #000; /* Changed from #fff to black */
+  transition: all 0.3s ease;
+}
